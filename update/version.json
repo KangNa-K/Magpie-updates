@@ -1,8 +1,8 @@
 {
-  "versionCode": 109,
-  "versionName": "1.2.18",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/Magpie-updates/releases/assets/797289482",
-  "sha256": "63ebfddc52ea477097e6bd3dd47ef41cf1bf2b2dc084a8b660c24ef180a424ad",
-  "size": 10082246,
-  "notes": "修复底部搜索栏在有搜索历史时丢失输入焦点、无法继续输入的问题，无需清除历史即可搜索。\n改进花瓣访问受限后的重试流程：支持打开安全验证页，手动完成验证后点击“验证后继续搜索”。\n花瓣搜索的翻页和更换关键词复用访客会话，减少重复验证。"
+  "versionCode": 110,
+  "versionName": "1.2.19",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/Magpie-updates/releases/assets/807467633",
+  "sha256": "0a60a9ded535b49a10b8084fb857e577071e86cb0833326dffc4dfcd10742254",
+  "size": 10082258,
+  "notes": "修复悬浮小窗调整大小时自动退出花瓣、Pinterest 图片搜索的问题。\n调整窗口大小后保留当前搜索界面、关键词、搜索结果和浏览位置，无需重新搜索。"
 }
