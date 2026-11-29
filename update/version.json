@@ -1,8 +1,8 @@
 {
-  "versionCode": 110,
-  "versionName": "1.2.19",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/Magpie-updates/releases/assets/807467633",
-  "sha256": "0a60a9ded535b49a10b8084fb857e577071e86cb0833326dffc4dfcd10742254",
+  "versionCode": 111,
+  "versionName": "1.2.20",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/Magpie-updates/releases/assets/807850390",
+  "sha256": "020e960f3f2c7941b14c43c83b500b2f1488ad3721a6854b887611e0464e6b10",
   "size": 10082258,
-  "notes": "修复悬浮小窗调整大小时自动退出花瓣、Pinterest 图片搜索的问题。\n调整窗口大小后保留当前搜索界面、关键词、搜索结果和浏览位置，无需重新搜索。"
+  "notes": "修复取消远程导入后失败项目、播放信息和重试进度丢失的问题。\n修复流媒体地址识别和 Android DASH 解析，改善 VP9/Opus 视频及无声视频导入。\n对暂不支持的 HLS 初始化片段切换提前提示，避免生成损坏文件。"
 }
