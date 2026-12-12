@@ -1,8 +1,8 @@
 {
-  "versionCode": 111,
-  "versionName": "1.2.20",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/Magpie-updates/releases/assets/807850390",
-  "sha256": "020e960f3f2c7941b14c43c83b500b2f1488ad3721a6854b887611e0464e6b10",
-  "size": 10082258,
-  "notes": "修复取消远程导入后失败项目、播放信息和重试进度丢失的问题。\n修复流媒体地址识别和 Android DASH 解析，改善 VP9/Opus 视频及无声视频导入。\n对暂不支持的 HLS 初始化片段切换提前提示，避免生成损坏文件。"
+  "versionCode": 112,
+  "versionName": "1.2.21",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/Magpie-updates/releases/assets/869411279",
+  "sha256": "d7df31a60a42eaa1da965ef2d19dedc96a57eb8acae440a65782b6a63347307c",
+  "size": 10083250,
+  "notes": "统一首页、素材详情、在线搜索和设置页的画廊风格，优化浅深色主题、字体层级和间距。\n优化筛选生效提示、多选标记及悬浮操作栏，设置入口恢复至侧栏。\n修复磨砂首次绘制和详情返回时的材质刷新，完善控件与菜单动效。"
 }
