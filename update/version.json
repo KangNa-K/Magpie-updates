@@ -1,8 +1,8 @@
 {
-  "versionCode": 112,
-  "versionName": "1.2.21",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/Magpie-updates/releases/assets/869411279",
-  "sha256": "d7df31a60a42eaa1da965ef2d19dedc96a57eb8acae440a65782b6a63347307c",
-  "size": 10083250,
-  "notes": "统一首页、素材详情、在线搜索和设置页的画廊风格，优化浅深色主题、字体层级和间距。\n优化筛选生效提示、多选标记及悬浮操作栏，设置入口恢复至侧栏。\n修复磨砂首次绘制和详情返回时的材质刷新，完善控件与菜单动效。"
+  "versionCode": 114,
+  "versionName": "1.3.0",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/Magpie-updates/releases/assets/888158495",
+  "sha256": "245eb2847c1491ab18d5f1783002441c01f048043e1eb1637132fbe2c8c515aa",
+  "size": 10255342,
+  "notes": "修复大型素材库增量修改后索引版本未同步的问题，避免下次打开或刷新时重复执行全库重建。"
 }
